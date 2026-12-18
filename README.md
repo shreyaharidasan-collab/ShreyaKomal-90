@@ -6,7 +6,7 @@ A simulation of a data centre's cooling system. When a cooling unit fails, the s
 which workloads to throttle, whether load can move to zones with spare capacity, and when a
 zone is stable enough to be called safe again. Every step is written to a timestamped incident log.
 
-Demo video: TODO add the D3 video link here before submitting
+Demo video: https://www.youtube.com/watch?v=z_Ko1pYiA_8
 
 ## Build and run
 
